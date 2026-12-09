@@ -1,0 +1,46 @@
+# ATAWI COMEDY
+
+> ATAWI COMEDYは、公式または公式系YouTubeで見られるお笑いネタを、大石セレクション（間・世界・ワード）で紹介するサイトです。笑いとの再会・出会いを届けます。
+
+公式YouTubeにあるお笑いネタ（コント・漫才）を1本ずつ紹介する個人運営のサイトです。各記事は、公式動画へのリンクと、見どころを書いた短い紹介文で構成しています。
+
+運営: 大石浩之（https://atawicomedy.link/about.html）
+
+- サイト: https://atawicomedy.link/
+- 全ページ一覧: https://atawicomedy.link/sitemap.xml
+
+## 主なページ
+
+- [プロフィール](https://atawicomedy.link/about.html): ATAWI COMEDYの運営者、大石浩之のプロフィールページです。
+- [お問い合わせ](https://atawicomedy.link/contact.html): ATAWI COMEDYへのお問い合わせページです。
+- [笑いと記憶](https://atawicomedy.link/home-and-memory.html): 笑いと記憶をテーマにしたATAWI COMEDYのページです。
+- [大石セレクション｜間・世界・ワード](https://atawicomedy.link/oishi-selection-viewpoint.html): ATAWI COMEDYの『大石セレクション』は、公式動画で見られるコント・漫才を、間・世界・ワードの3つの入口から敬意を持って紹介するための見立てです。
+- [大石再生リスト](https://atawicomedy.link/playlist/): 大石が最近見た・出会ったお笑いネタの履歴です。
+
+## 芸人ごとの一覧
+
+- [ジェラードンの大石セレクション150本](https://atawicomedy.link/performers/gerrardon/): 病院の待合室、コンビニ、喫茶店。いつもの場所にルールの違う人物が一人混ざると、景色が変わります。
+- [ハナコの公式ネタ](https://atawicomedy.link/performers/hanako/): ハナコの公式ネタ動画307本。ネタ名で検索し、公式YouTubeから視聴できます。
+- [ジャルジャルの公式ネタ](https://atawicomedy.link/performers/jarujaru/): ジャルジャルの公式ネタ動画3,384本。ネタ名で検索し、公式YouTubeから視聴できます。
+- [陣内智則の公式ネタ](https://atawicomedy.link/performers/jinnai-tomonori/): 陣内智則の公式ネタ動画96本。ネタ名で検索し、公式YouTubeから視聴できます。
+- [かが屋の公式ネタ一覧](https://atawicomedy.link/performers/kagaya/): 喫茶店で過ごす時間、親と子の会話、デートの帰り道。加賀と賀屋が演じる日常の一場面を、演目ごとに楽しめます。
+- [ナイツの公式ネタ一覧](https://atawicomedy.link/performers/knights/): 言い間違いを拾う土屋のひと言や、塙が話を続ける間に耳を傾けたくなる漫才。独演会や寄席の映像から選べます。
+- [ミルクボーイの公式ネタ](https://atawicomedy.link/performers/milkboy/): ミルクボーイの公式ネタ動画20本。ネタ名で検索し、公式YouTubeから視聴できます。
+- [中川家の公式ネタ一覧](https://atawicomedy.link/performers/nakagawake/): 店員と客、親子、職場の同僚。身近な人の声や仕草に耳を澄ませたくなる「中川家の寄席」から選べます。
+- [ラーメンズの公式ネタ一覧](https://atawicomedy.link/performers/rahmens/): 小林賢太郎と片桐仁の公演コント100本。『鯨』『TEXT』など、公演名からも探せます。
+- [レインボーの大石セレクション150本](https://atawicomedy.link/performers/rainbow/): 病室で初めて会う彼女と母、深夜にラーメンを食べるか迷う二人。家族や友達の距離が、言葉と沈黙に表れます。
+- [ラバーガールの公式ネタ一覧](https://atawicomedy.link/performers/rubber-girl/): 丁寧に話す二人の会話が、いつの間にかかみ合わなくなる。単独ライブの舞台コントと第2チャンネルの新ネタを集めました。
+- [タイムマシーン3号の公式ネタ一覧](https://atawicomedy.link/performers/time-machine-3go/): 山本が出したお題に、関はどんな言葉を返すのか。言葉遊びの漫才から、二人が役になりきるコントまで選べます。
+- [バイきんぐの公式ネタ一覧](https://atawicomedy.link/performers/viking/): ひとことで空気が変わる二人のやりとり。単独ライブで披露したコントを、公演名とあわせて紹介します。
+
+## テーマ別ガイド
+
+- [4組の公式ネタ動画](https://atawicomedy.link/guides/four-performers/): ジャルジャル・ハナコ・ミルクボーイ・陣内智則の公式ネタ動画を芸人別に探せます。
+- [7組のコント・漫才を公式動画で見る](https://atawicomedy.link/guides/konto-manzai/): 中川家、ラバーガール、タイムマシーン3号、かが屋、バイきんぐ、ナイツ、ラーメンズ。芸人名から、公式で見られる一本を選べます。
+- [芸人別に探す コント・漫才の公式動画98本](https://atawicomedy.link/guides/official-neta-100/): 芸人9組のコント・漫才を、公式YouTubeから98本紹介しています。芸人名から選んで、ネタの紹介・再生時間・公式動画を確認できます。
+- [サンドウィッチマンのコント3選｜ピザ・携帯ショップ・旅館の公式動画](https://atawicomedy.link/guides/sandwichman-konto/): サンドウィッチマンのコントを公式YouTubeで見るなら。ピザのデリバリー、携帯ショップ、旅館の公式動画と、ネタバレなしで楽しむ見どころを紹介します。
+
+## ネタの紹介記事
+
+- [記事一覧](https://atawicomedy.link/articles/): ATAWI COMEDYで公開しているお笑いネタ記事の一覧です。公式YouTubeで見られるネタを、間・世界・ワードの視点で紹介します。
+- ほか5109ページ（全ページ一覧を参照）

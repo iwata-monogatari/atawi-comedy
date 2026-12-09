@@ -1,0 +1,43 @@
+{
+  "base": "https://atawicomedy.link",
+  "site_name": "ATAWI COMEDY",
+  "root": "../..",
+  "clean_urls": "html",
+  "page_types": {
+    "articles/": "Article"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "大石浩之",
+    "url": "https://atawicomedy.link/about.html"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "大石浩之",
+    "url": "https://atawicomedy.link/about.html"
+  },
+  "breadcrumb_class": "guide-crumb|breadcrumb",
+  "breadcrumb_home": "ATAWI COMEDY",
+  "breadcrumb_self": true,
+  "exclude": [
+    ".git",
+    ".github",
+    "node_modules",
+    "articles-md",
+    "assets",
+    "data",
+    "functions",
+    "js"
+  ],
+  "llms_notes": [
+    "公式YouTubeにあるお笑いネタ（コント・漫才）を1本ずつ紹介する個人運営のサイトです。各記事は、公式動画へのリンクと、見どころを書いた短い紹介文で構成しています。"
+  ],
+  "llms_caps": {
+    "articles": 1
+  },
+  "llms_sections": {
+    "performers": "芸人ごとの一覧",
+    "guides": "テーマ別ガイド",
+    "articles": "ネタの紹介記事"
+  }
+}
