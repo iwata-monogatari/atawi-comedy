@@ -1,3 +1,4 @@
+import {withNetwork} from '../shared/site-network/network-directory.mjs';
 const BLOCKED_EXACT_PATHS = new Set([
   "/package.json",
   "/package-lock.json",
@@ -23,7 +24,7 @@ function isBlockedPath(pathname) {
     BLOCKED_PREFIXES.some((prefix) => pathname.startsWith(prefix));
 }
 
-export async function onRequest(context) {
+async function onRequestOriginal(context) {
   const { pathname } = new URL(context.request.url);
 
   if (isBlockedPath(pathname)) {
@@ -38,4 +39,8 @@ export async function onRequest(context) {
   }
 
   return context.next();
+}
+
+export async function onRequest(context) {
+  return withNetwork(context, () => onRequestOriginal(context));
 }
