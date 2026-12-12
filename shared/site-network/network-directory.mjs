@@ -74,7 +74,7 @@ function readingGuide(path, dedicated) {
   const tag = dedicated ? "h1" : "h2";
   const links = localGuide.refs.filter((_, n)=>n!==active).map(([href,label])=>`<a href="${esc(href)}">${esc(label)}</a>`).join("　");
   const data = dedicated ? '<script type="application/ld+json">{"@context":"https://schema.org","@type":"ItemList","name":"好きな芸人のコントや漫才を探すには？","itemListElement":[{"@type":"ListItem","position":1,"name":"コントの選び方","url":"https://atawicomedy.link/oishi-selection-viewpoint.html"},{"@type":"ListItem","position":2,"name":"芸人別の公式動画","url":"https://atawicomedy.link/guides/official-neta-100/"},{"@type":"ListItem","position":3,"name":"サンドウィッチマンのコント3選","url":"https://atawicomedy.link/guides/sandwichman-konto/"}]}</script>' : "";
-  return `<nav class="an-guide" aria-label="このサイトの読み方"><${tag}>${esc(localGuide.q)}</${tag}><p>${esc(localGuide.a)}</p><p>${links}</p></nav>${data}`;
+  return `<nav class="an-guide" aria-label="このサイトの読み方"><${tag}>${esc(localGuide.q)}</${tag}><p>${esc(localGuide.a)}</p><p>${links}</p><p>コントでは「間・世界・ワード」に注目しています。音楽ではどこを聴くのか、<a href="https://atawimusic.link/oishi-selection-viewpoint">ATAWI MUSICの選曲基準</a>で曲・歌詞・映像の見方を紹介しています。</p></nav>${data}`;
 }
 export function renderDirectory(directory = snapshot, {expanded = false, home = false, path = '/'} = {}) {
   validateDirectory(directory);
