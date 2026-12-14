@@ -62,7 +62,8 @@ for (const video of publishedVideos) {
     continue;
   }
 
-  const articlePath = video.article_url.replace(/^\//, "");
+  const relativeUrl = video.article_url.replace(/^\//, "");
+  const articlePath = /^articles\/[a-z0-9-]+$/.test(relativeUrl) ? relativeUrl + ".html" : relativeUrl;
   if (!exists(articlePath)) {
     fail(`${video.id} points to missing article file: ${video.article_url}`);
   } else if (!readText(articlePath).includes("大石セレクション：")) {
@@ -81,7 +82,7 @@ try {
 }
 
 for (const video of publishedVideos) {
-  if (video.article_url && !sitemap.includes(`https://atawicomedy.link${video.article_url}`)) {
+  if (video.article_url && !sitemap.includes(`<loc>https://atawicomedy.link${video.article_url}</loc>`)) {
     fail(`${video.id} is missing from sitemap.xml`);
   }
 }

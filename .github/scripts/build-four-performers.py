@@ -113,6 +113,8 @@ write('guides/four-performers/index.html', page('4組の公式ネタ動画', '�
 by_url = {v['article_url']: v for v in videos}
 for v in videos:
     article = v['article_url'].lstrip('/')
+    if re.fullmatch(r'articles/[a-z0-9-]+', article):
+        article += '.html'
     if article and (ROOT / article).is_file():
         text = read(article)
         if '大石セレクション：' not in text:
